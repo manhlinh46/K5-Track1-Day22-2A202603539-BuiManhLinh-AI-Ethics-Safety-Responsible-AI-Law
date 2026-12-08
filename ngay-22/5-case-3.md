@@ -1,6 +1,4 @@
-# 5 · Case study 3 (nếu có) — <!-- Điền tên case -->
-
-> Không làm case 3: xóa toàn bộ nội dung file này và chỉ để lại dòng `Không làm case 3.`
+# 5 · Case study 3 (nếu có) — UnitedHealth bị kiện vì dùng thuật toán nH Predict cắt chi trả phục hồi chức năng (2023)
 
 > Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
 
@@ -8,26 +6,26 @@
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | UnitedHealth Group / UnitedHealthcare · thuật toán **nH Predict** của NaviHealth (công ty UnitedHealth mua lại) [1][2] |
+| 2. Thời gian, địa điểm / bối cảnh | Mỹ. Đơn kiện tập thể được nộp tại Tòa án Liên bang Quận Minnesota, theo STAT và Healthcare Dive (14–15/11/2023), thay mặt gia đình hai người hưởng Medicare Advantage của UnitedHealthcare đã qua đời, cư trú ở Wisconsin [1][2]. UnitedHealth dùng công cụ này từ ít nhất năm 2019 và mua NaviHealth vào năm sau đó [2]. Bối cảnh: chi trả cho chăm sóc phục hồi chức năng (rehab) sau nằm viện |
+| 3. AI được dùng để làm gì | **Dự đoán thời gian nằm** cơ sở phục hồi chức năng của bệnh nhân; theo đơn kiện, công ty dùng mốc dự đoán này để từ chối chi trả khi bệnh nhân ở quá mốc [1][2] |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | **Đã xảy ra: vụ kiện. Nội dung là cáo buộc, chưa phải phán quyết.** Đơn kiện cáo buộc UnitedHealth dùng nH Predict để cắt chi trả rehab dù biết thuật toán có tỷ lệ sai cao, và ép nhân viên bám sát dự đoán của thuật toán [1][2]. UnitedHealth nói vụ kiện "không có cơ sở", công cụ "không dùng để ra quyết định chi trả" mà chỉ "là hướng dẫn" [1][2] |
+| 5. Số liệu có nguồn | **Hơn 90%** quyết định từ chối chi trả từ nH Predict bị lật khi khiếu nại, theo đơn kiện (cáo buộc; đơn kiện gọi đây là "tỷ lệ sai 90%", tính bằng tỷ lệ từ chối bị đảo ngược qua khiếu nại nội bộ hoặc thẩm phán hành chính) [1][2] <br> Chỉ **0,2%** sẽ nộp khiếu nại (STAT ghi là cáo buộc trong đơn kiện [1]; Healthcare Dive ghi là số liệu năm 2021 của KFF về các gói bảo hiểm ACA marketplace [2]) <br> Quản lý đặt mục tiêu giữ thời gian rehab trong phạm vi **1%** so với số ngày thuật toán dự đoán, theo tài liệu nội bộ [1] <br> **2** nguyên đơn (gia đình hai người hưởng bảo hiểm đã qua đời) [1][2] |
+| 6. Nguồn | [1] Casey Ross, Bob Herman · "UnitedHealth faces class action lawsuit over algorithmic care denials in Medicare Advantage plans" · STAT · 14/11/2023 · https://www.statnews.com/2023/11/14/unitedhealth-class-action-lawsuit-algorithm-medicare-advantage/ <br> [2] Rebecca Pifer Parduhn · "UnitedHealth sued over use of algorithm to deny care for MA members" · Healthcare Dive · 15/11/2023 · https://www.healthcaredive.com/news/unitedhealth-algorithm-lawsuit-care-denials/699834/ |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận:** có vụ kiện tập thể được nộp tại Minnesota vào tháng 11/2023 [1][2]; nH Predict dự đoán thời gian nằm rehab [1][2]; UnitedHealth bác bỏ cáo buộc [1][2]. <br> **Cáo buộc, chưa được tòa xác nhận:** tỷ lệ "sai" 90%, chỉ tiêu 1%, việc cố ý dựa vào tỷ lệ khiếu nại thấp [1][2]. <br> **Nhận định của tôi:** chỉ tiêu bám dự đoán trong 1% biến một công cụ "gợi ý" thành quyết định trên thực tế. Người duyệt có mặt nhưng không có quyền gạt thật, đúng dấu hiệu "duyệt cho có". Đây là suy luận từ cáo buộc [1]. <br> **Chưa có bằng chứng:** (a) độ chính xác thật của nH Predict, vì "90%" là tỷ lệ bị lật khi khiếu nại, không phải sai số đo trên toàn bộ ca; (b) tổng số người bị từ chối chi trả; (c) hai nguyên đơn qua đời có liên quan nhân quả tới việc bị cắt chi trả hay không, vì các nguồn đã đọc không khẳng định; (d) nH Predict có dùng machine learning hay chỉ là thuật toán thống kê, vì nguồn chỉ gọi là "algorithm"; (e) kết quả vụ kiện. Hai nguồn **ghi khác nhau** về xuất xứ con số 0,2%, nên tôi giữ cả hai cách ghi. |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Bệnh nhân lớn tuổi đang phục hồi chức năng sau nằm viện **chạm mốc ngày do nH Predict dự đoán**; theo đơn kiện, công ty từ chối chi trả tiếp dù bác sĩ điều trị có thể đánh giá bệnh nhân vẫn cần chăm sóc [1][2] |
+| 2. Stakeholder bị ảnh hưởng | (a) Người hưởng Medicare Advantage đang rehab: **không dùng** công cụ, chỉ bị áp kết quả. <br> (b) Gia đình, người chăm sóc: phải trả tiền hoặc đưa bệnh nhân về nhà. <br> (c) Nhân viên quản lý ca (clinical case managers) chịu chỉ tiêu 1% [1]. <br> (d) Cơ sở rehab, bác sĩ điều trị. <br> (e) UnitedHealth, NaviHealth: rủi ro pháp lý. |
+| 3. Failure mode | **Tin AI quá mức (over reliance)**. Căn cứ: theo tài liệu nội bộ mà STAT dẫn, quản lý đặt mục tiêu giữ thời gian rehab trong 1% so với dự đoán của thuật toán [1], tức là bắt con người coi output là kết luận cuối. <br> Lỗi dự đoán của model chưa đủ căn cứ để chấm riêng, vì tỷ lệ bị lật khi khiếu nại không đo trực tiếp độ chính xác. |
+| 4. Layer bắt đầu lỗi | **Chưa đủ dữ liệu. Giả thuyết: lớp quy trình con người và giao diện quyết định (UX)**, vì nguồn mô tả chỉ tiêu 1% ép nhân viên bám dự đoán [1], làm mất bước con người được phép gạt kết quả. **Model:** chưa đủ dữ liệu, nguồn không công bố cách xây dựng hay đánh giá nH Predict. |
+| 5. Harm xảy ra là gì? | (a) Người hưởng bảo hiểm: bị từ chối chi trả rehab, theo cáo buộc **đã xảy ra** với các nguyên đơn [1][2]; tổn hại sức khỏe vì phải dừng rehab sớm là **nguy cơ**, nguồn không xác nhận. <br> (b) Gia đình: **nguy cơ** thiệt hại tài chính khi tự trả chi phí, cộng gánh nặng chăm sóc. <br> (c) Nhân viên quản lý ca: theo cáo buộc, **đã chịu** áp lực chỉ tiêu [1]. <br> (d) Cơ sở rehab: **nguy cơ** không được thanh toán. <br> (e) UnitedHealth: **đã bị kiện** [1][2]; nguy cơ bị phạt và mất uy tín. |
+| 6. Harm lens | Financial loss (thiệt hại tài chính) · Injury (nguy cơ tổn hại sức khỏe do dừng điều trị sớm) · Opportunity loss (mất quyền tiếp cận chăm sóc) |
+| 7. Severity | Chưa đủ dữ liệu để đánh giá |
+| 8. Scale | Chưa đủ dữ liệu để đánh giá |
+| 9. Probability | Theo cáo buộc của đơn kiện: **hơn 90%** quyết định từ chối bị khiếu nại đã bị lật [1][2], tức là gần như mọi trường hợp có khiếu nại đều cho thấy từ chối là sai. Chỉ **0,2%** người bị từ chối khiếu nại [1], nên khả năng một quyết định sai được sửa là rất thấp. |
+| 10. Frequency | Chưa đủ dữ liệu để đánh giá |
+| 11. Vì sao? | **Severity** để "Chưa đủ": nguồn không công bố hậu quả sức khỏe; hai nguyên đơn đã qua đời nhưng nguồn đã đọc không xác lập quan hệ nhân quả với việc bị cắt chi trả. <br> **Scale** để "Chưa đủ": cả hai nguồn không nêu tổng số người bị nH Predict từ chối chi trả. <br> **Probability** dựa trên tỷ lệ 90% và 0,2% [1][2], nhưng đây là **cáo buộc** và 90% chỉ tính trên các ca có khiếu nại, không phải trên toàn bộ ca. <br> **Frequency** để "Chưa đủ": không có số ca từ chối theo tháng hoặc năm. |

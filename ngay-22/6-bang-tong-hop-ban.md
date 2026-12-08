@@ -2,8 +2,8 @@
 
 > Điền theo [Bài tập 2](../docs/06-table-pattern.md). Cả bàn chốt chung hai phần: **A** tổng hợp theo ngành, **B** kết luận bốn câu hỏi rút ra từ phần A. **Mỗi người** chép cả hai phần vào file này trong repo của mình.
 
-- Bàn số: <!-- Điền -->
-- Thành viên và ngành: <!-- Điền: Họ tên — ngành; Họ tên — ngành; … -->
+- Bàn số: 2
+- Thành viên và ngành: Bùi Mạnh Linh - Y tế
 
 ## A · Tổng hợp theo ngành
 
@@ -11,7 +11,7 @@ Mỗi ngành trong bàn một dòng; hai người cùng ngành thì gộp chung 
 
 | Ngành | Mức độ high stakes | Harm hay lặp lại | Layer hay bắt đầu lỗi | Human in the loop hoặc guardrail |
 |---|---|---|---|---|
-| <!-- Điền: ngành (người mang) --> | <!-- Điền: Snapshot dòng 2 --> | <!-- Điền: harm lens trong case đã làm --> | <!-- Điền: Harm Map trường 4, ghi rõ nếu là giả thuyết --> | <!-- Điền: Snapshot dòng 4 --> |
+| Y tế / symptom checker / health assistant (Bùi Mạnh Linh) | Cao: AI quyết định trên thực tế ai được cảnh báo sớm, ai được chăm sóc thêm, ai được chi trả; ảnh hưởng tới sức khỏe và tính mạng; bệnh nhân thường không biết mình bị AI chấm điểm | Injury (Epic Sepsis Model) · Opportunity loss và Dignity loss (thuật toán Optum) | Model: có căn cứ ở cả hai case (Epic: AUROC 0,63; Optum: dùng chi phí làm proxy). UX và ngưỡng cảnh báo: giả thuyết (Epic) | Rất cao: kiểm định ngoài trước khi triển khai, tách kết quả theo nhóm; bác sĩ xem lại mọi cảnh báo và mọi quyết định cắt chi trả trước khi áp dụng, có quyền gạt; theo dõi định kỳ tỷ lệ bỏ sót, tỷ lệ gạt |
 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
 
